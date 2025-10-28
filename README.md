@@ -1,6 +1,4 @@
-## 📘 Docker Notes in Short
-
----
+## 📘 Streamlit Notes in Short
 
 # **Module 1: Basics of Streamlit**
 
@@ -2774,4 +2772,5 @@ docker run -p 8501:8501 my_streamlit_app
 | `@st.cache_resource`                   | Cache persistent objects      |
 
 ---
+
 
